@@ -1,0 +1,6 @@
+- insert:
+    - id: llm-thinking-tag-repair
+      name: dsh-thinking-tag-repair
+      config:
+        providers:
+          - vpcc

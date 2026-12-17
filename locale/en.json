@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Thinking tag repair",
+    "description": "Recovers reasoning that a model leaks into visible text as <thinking> markup, moving it back into the thinking section. Only tags at the start of a text block are recognized, so a literal leading tag can be moved too; raw markup after the closing tag is left as visible text. Configured for the vpcc provider by default and configurable with the providers and models options."
+  }
+}
